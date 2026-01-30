@@ -22,5 +22,9 @@ date_default_timezone_set('Asia/Jakarta');
 // 3) Include file konfigurasi & fungsi inti
 require_once __DIR__ . '/../config/database.php';
 require_once __DIR__ . '/helpers.php';
+require_once __DIR__ . '/permissions.php';
 require_once __DIR__ . '/auth.php';
+require_once __DIR__ . '/db.php';
+require_once __DIR__ . '/../oop/Database.php';
+require_once __DIR__ . '/../oop/Repositories/SettingRepository.php';
 ?>
