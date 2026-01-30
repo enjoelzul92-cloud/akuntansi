@@ -17,7 +17,7 @@ if (session_status() === PHP_SESSION_NONE) {
 }
 
 // 2) Timezone Indonesia (sesuaikan kalau perlu)
-date_default_timezone_set('Asia/Jakart');
+date_default_timezone_set('Asia/Jakarta');
 
 // 3) Include file konfigurasi & fungsi inti
 require_once __DIR__ . '/../config/database.php';
