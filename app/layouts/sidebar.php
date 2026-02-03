@@ -184,6 +184,15 @@
                     </li>
                 <?php endif; ?>
 
+                <?php if (can('production')) : ?>
+                    <li class="nav-item">
+                        <a href="<?= base_url('index.php?page=production'); ?>" class="nav-link">
+                            <i class="nav-icon fas fa-industry"></i>
+                            <p>Produksi</p>
+                        </a>
+                    </li>
+                <?php endif; ?>
+
                 <?php if (can('inventory')) : ?>
                     <li class="nav-item">
                         <a href="<?= base_url('index.php?page=inventory'); ?>" class="nav-link">
@@ -213,27 +222,41 @@
 
                 <?php if (can('fixed_assets')) : ?>
                     <li class="nav-item">
-                        <a href="<?= base_url('index.php?page=fixed_assets'); ?>" class="nav-link">
+                        <a href="#" class="nav-link">
                             <i class="nav-icon fas fa-building"></i>
-                            <p>Aset Tetap</p>
+                            <p>
+                                Aset Tetap
+                                <i class="right fas fa-angle-left"></i>
+                            </p>
                         </a>
+                        <ul class="nav nav-treeview">
+                            <li class="nav-item">
+                                <a href="<?= base_url('index.php?page=fixed_assets_purchase'); ?>" class="nav-link">
+                                    <i class="far fa-circle nav-icon"></i>
+                                    <p>Pembelian</p>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="<?= base_url('index.php?page=fixed_assets_sales'); ?>" class="nav-link">
+                                    <i class="far fa-circle nav-icon"></i>
+                                    <p>Penjualan</p>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="<?= base_url('index.php?page=fixed_assets_depr'); ?>" class="nav-link">
+                                    <i class="far fa-circle nav-icon"></i>
+                                    <p>Depresiasi</p>
+                                </a>
+                            </li>
+                        </ul>
                     </li>
                 <?php endif; ?>
 
-                <?php if (can('payroll')) : ?>
+                <?php if (can('contacts')) : ?>
                     <li class="nav-item">
-                        <a href="<?= base_url('index.php?page=payroll'); ?>" class="nav-link">
-                            <i class="nav-icon fas fa-money-check-alt"></i>
-                            <p>Payroll</p>
-                        </a>
-                    </li>
-                <?php endif; ?>
-
-                <?php if (can('distribution')) : ?>
-                    <li class="nav-item">
-                        <a href="<?= base_url('index.php?page=distribution'); ?>" class="nav-link">
-                            <i class="nav-icon fas fa-route"></i>
-                            <p>Distribusi</p>
+                        <a href="<?= base_url('index.php?page=contacts'); ?>" class="nav-link">
+                            <i class="nav-icon fas fa-address-book"></i>
+                            <p>Kontak</p>
                         </a>
                     </li>
                 <?php endif; ?>
@@ -252,15 +275,6 @@
                         <a href="<?= base_url('index.php?page=settings'); ?>" class="nav-link">
                             <i class="nav-icon fas fa-cogs"></i>
                             <p>Pengaturan</p>
-                        </a>
-                    </li>
-                <?php endif; ?>
-
-                <?php if (can('faq')) : ?>
-                    <li class="nav-item">
-                        <a href="<?= base_url('index.php?page=faq'); ?>" class="nav-link">
-                            <i class="nav-icon fas fa-question-circle"></i>
-                            <p>FAQ</p>
                         </a>
                     </li>
                 <?php endif; ?>

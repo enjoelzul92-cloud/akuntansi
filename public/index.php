@@ -16,7 +16,7 @@ $routes = [
     'login' => __DIR__ . '/../app/pages/auth/login.php',
     'logout' => __DIR__ . '/../app/pages/auth/logout.php',
 
-        // SALES
+    // SALES
     'sales_overview'         => __DIR__ . '/../app/pages/sales/overview.php',
     'sales_invoices'         => __DIR__ . '/../app/pages/sales/invoices.php',
     'sales_deliveries'       => __DIR__ . '/../app/pages/sales/deliveries.php',
@@ -33,19 +33,19 @@ $routes = [
     // OTHER MODULES
     'expenses'               => __DIR__ . '/../app/pages/expenses/index.php',
     'products'               => __DIR__ . '/../app/pages/products/index.php',
+    'production'             => __DIR__ . '/../app/pages/production/index.php',
     'inventory'              => __DIR__ . '/../app/pages/inventory/index.php',
     'reports'                => __DIR__ . '/../app/pages/reports/index.php',
     'cash_bank'              => __DIR__ . '/../app/pages/cash_bank/index.php',
     'accounts'               => __DIR__ . '/../app/pages/accounts/index.php',
     'fixed_assets'           => __DIR__ . '/../app/pages/fixed_assets/index.php',
-    'payroll'                => __DIR__ . '/../app/pages/payroll/index.php',
-    'distribution'           => __DIR__ . '/../app/pages/distribution/index.php',
+    'fixed_assets_purchase'  => __DIR__ . '/../app/pages/fixed_assets/purchase.php',
+    'fixed_assets_sales'     => __DIR__ . '/../app/pages/fixed_assets/sales.php',
+    'fixed_assets_depr'      => __DIR__ . '/../app/pages/fixed_assets/depreciation.php',
+    'contacts'               => __DIR__ . '/../app/pages/contacts/index.php',
     'settings'               => __DIR__ . '/../app/pages/settings/index.php',
-    'faq'                    => __DIR__ . '/../app/pages/faq/index.php',
     'forbidden'              => __DIR__ . '/../app/pages/errors/403.php',
-    'accounts'               => __DIR__ . '/../app/pages/accounts/index.php',
     'accounts_create'        => __DIR__ . '/../app/pages/accounts/create.php',
-    'cash_bank'              => __DIR__ . '/../app/pages/cash_bank/index.php',
     'cash_bank_detail'       => __DIR__ . '/../app/pages/cash_bank/detail.php',
 ];
 

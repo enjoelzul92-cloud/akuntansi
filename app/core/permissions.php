@@ -26,15 +26,14 @@ function all_permissions()
         'purchases',
         'expenses',
         'products',
+        'production',
         'inventory',
         'reports',
         'cash_bank',
         'accounts',
         'fixed_assets',
-        'payroll',
-        'distribution',
+        'contacts',
         'settings',
-        'faq',
         'dashboard',
     ];
 }
@@ -54,14 +53,13 @@ function role_permissions()
             'purchases',
             'expenses',
             'products',
+            'production',
             'inventory',
             'cash_bank',
             'reports',
             'accounts',
             'fixed_assets',
-            'payroll',
-            'distribution',
-            'faq',
+            'contacts',
             // admin tidak punya settings (contoh kebijakan awal)
         ],
 
@@ -71,7 +69,7 @@ function role_permissions()
             'purchases',
             'expenses',
             'cash_bank',
-            'faq',
+            'contacts',
             // staff tidak punya accounts, reports, settings, dll
         ],
     ];
@@ -104,19 +102,19 @@ function page_permission_map()
         // lainnya
         'expenses'               => 'expenses',
         'products'               => 'products',
+        'production'             => 'production',
         'inventory'              => 'inventory',
         'reports'                => 'reports',
         'cash_bank'              => 'cash_bank',
         'accounts'               => 'accounts',
         'fixed_assets'           => 'fixed_assets',
-        'payroll'                => 'payroll',
-        'distribution'           => 'distribution',
         'settings'               => 'settings',
-        'faq'                    => 'faq',
+        'contacts'               => 'contacts',
         'forbidden'              => 'dashboard',
-        'accounts'               => 'accounts',
         'accounts_create'        => 'accounts',
-        'cash_bank'              => 'cash_bank',
         'cash_bank_detail'       => 'cash_bank',
+        'fixed_assets_purchase'  => 'fixed_assets',
+        'fixed_assets_sales'     => 'fixed_assets',
+        'fixed_assets_depr'      => 'fixed_assets',
     ];
 }
